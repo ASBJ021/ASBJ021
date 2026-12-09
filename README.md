@@ -35,7 +35,6 @@ agents and robots that actually do something with that understanding.
 | [**Genetic Patch Pruning**](https://github.com/ASBJ021/GeneticPatchPruning) | Improves Vision Transformer efficiency by pruning patches with a genetic algorithm. | PyTorch · Jupyter |
 | [**Adaptive Tokenization**](https://github.com/ASBJ021/Adaptive-Tokenization) | Experiments comparing tokenization strategies for vision-language models. | Python · VLMs |
 | [**Agent Skills**](https://github.com/ASBJ021?tab=repositories&q=agent-skill) | Open-source skill packs that give LLM agents real workflows — [jobs](https://github.com/ASBJ021/jobs-agent-skill), [fiverr](https://github.com/ASBJ021/fiverr-agent-skill), [youtube](https://github.com/ASBJ021/youtube-agent-skill). | Python · MIT |
-| **PAL-AI** | Coming soon 🚧 | Python |
  
 ---
  
